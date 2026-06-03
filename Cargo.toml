@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "kasane-client",
+    "cargo-kasane",
+]
+resolver = "2"
